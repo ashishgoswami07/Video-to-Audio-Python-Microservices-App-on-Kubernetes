@@ -1,0 +1,5 @@
+uploads/
+audio/
+__pycache__/
+*.pyc
+.env
