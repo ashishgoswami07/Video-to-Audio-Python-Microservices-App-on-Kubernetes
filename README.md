@@ -1,64 +1,63 @@
-# Video-to-Audio-Python-Microservices-App-on-Kubernetes
-Finally - 
-# Video-to-Audio Python Microservices App on Kubernetes
+# 🎬 Video to Audio Converter (Python Microservice)
 
-A backend application that converts video files into audio (MP3) using Python, Flask, and FFmpeg.  
-Designed as a learning project with a clear path toward Docker and Kubernetes-based microservices.
+A simple **Video to Audio Converter** built using **Python, Flask, FFmpeg**, and **Docker**.  
+Upload a video file and instantly download the extracted **MP3 audio**.
 
 ---
 
-## Architecture
-Client → Flask Backend → FFmpeg → MP3 Output
-| |
-uploads/ audio/
+## 🚀 Features
+- Upload video files via web UI
+- Convert video to MP3 using FFmpeg
+- Download converted audio file
+- Clean & responsive frontend
+- Dockerized for easy deployment
+- Ready for Kubernetes deployment
 
 ---
 
-## Features
-
-- Video upload via browser
-- Server-side video storage
-- Audio extraction using FFmpeg
-- MP3 generation
-- Clean GitHub-ready structure
-
----
-
-## Tech Stack
-
-Python | Flask | FFmpeg | Git | Docker & Kubernetes (Planned)
+## 🛠 Tech Stack
+- **Backend:** Python, Flask
+- **Media Processing:** FFmpeg
+- **Frontend:** HTML, CSS
+- **Containerization:** Docker
+- **Orchestration (Next):** Kubernetes
 
 ---
 
-## Project Structure
-
-main.py
-uploads/ (git ignored)
-audio/ (git ignored)
-.gitignore
-README.md
+## 📂 Project Structure
+Video-to-Audio-Python-Microservices-App-on-Kubernetes
+│
+├── main.py
+├── Dockerfile
+├── README.md
+├── .gitignore
+├── uploads/
+└── audio/
 
 ---
 
-## Run Locally
-
+## ⚙️ Run Locally (Without Docker)
 ```bash
-git clone https://github.com/ashishgoswami07/Video-to-Audio-Python-Microservices-App-on-Kubernetes.git
-cd Video-to-Audio-Python-Microservices-App-on-Kubernetes
-python -m pip install flask
+pip install flask
 python main.py
-http://127.0.0.1:5000
-Notes
 
-Video must contain an audio stream
 
-Flask dev server is used
+🐳 Run Using Docker
+docker build -t video-to-audio-app .
+docker run -p 5000:5000 video-to-audio-app
 
-Media files are excluded from GitHub
 
-Author
+---
 
-Ashish Goswami
-B.Tech CSE Student
+### 💡 Tip (Important for Resume)
+Project title likho:
+> **Cloud-Native Video to Audio Converter using Python, Docker & Kubernetes**
+
+Agar bole to next step me:
+- Kubernetes YAML bana dete hain  
+- Resume points likh deta hoon  
+- Architecture diagram samjha deta hoon  
+
+Bas bol bhai 🚀
 
 
