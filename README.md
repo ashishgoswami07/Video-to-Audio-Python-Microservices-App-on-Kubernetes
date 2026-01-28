@@ -47,17 +47,6 @@ docker build -t video-to-audio-app .
 docker run -p 5000:5000 video-to-audio-app
 
 
----
 
-### 💡 Tip (Important for Resume)
-Project title likho:
-> **Cloud-Native Video to Audio Converter using Python, Docker & Kubernetes**
-
-Agar bole to next step me:
-- Kubernetes YAML bana dete hain  
-- Resume points likh deta hoon  
-- Architecture diagram samjha deta hoon  
-
-Bas bol bhai 🚀
 
 
